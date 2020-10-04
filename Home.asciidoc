@@ -1,0 +1,49 @@
+**Site reliability engineering (SRE)** creates a bridge between development and operations by applying a software engineering mindset to infrastructure and operations problems.
+
+“Fundamentally, it’s what happens when you ask a software engineer to design an operations function. “
+--Ben Treynor Sloss, VP Google Engineering, founder of Google SRE
+
+In general, a Site Reliability Engineer is responsible for the capacity planning, availability, performance, monitoring, latency, change management, and emergency response for the platforms and services.
+
+**SRE Culture**
+
+1. Reduce Organizations Silos
+a. SRE shares ownership/responsibilities of production with developers.
+b. Use same tooling to make sure everyone has same views and same approach working with production.
+2. Accept Failure as Normal
+a. Accept Failure as Normal by introducing the concept of Error budget, that how much a system can go out of specs.
+b. SRE has postmortems to make sure the failures happen in production systems don't happen the exact same way more than once.
+3. Implement Gradual Change
+a. Roll out things to a small percentage of fleet before moving it for all users
+4. Leverage Tooling and Automation
+a. Try to eliminate or at least reduce manual work (toil) as much as possible.
+5. Measure Everything
+a. Measuring toil and the metrics of the system that are important for business to run as expected.
+
+
+**The Six TTX metrices**
+
+Time to Detect (TTD)
+
+The time from the impact occurred to the time it is detected or reported. This metric determines the quality and accuracy of the monitoring ins place. The TTD helps in establishing the right balance between the monitoring sensitivity (to find all of the customer issues quickly and accurately) and response to incident (for issues that actually impact customers).
+
+TTA (Time to Acknowledge)
+
+The time taken to acknowledge the problem once it is detected.
+
+
+Time to Engage (TTE)
+
+The time from detection until the appropriate engineer is engaged. This metric is important to understand the effectiveness of mobilizing of response. It includes the triage time (determining severity and ownership) as well as the time to escalate and onboard the engineer to fix.
+
+Time to Mitigate (TTM)
+
+The time taken by the engineer to identify and mitigate the issue say, a work around for business continuity.
+
+Time to Resolve (TTR)
+
+The time taken by the team to do the postmortem and complete all the action items for permanent fix of the issue.
+
+Time to Failure (TTF)
+
+The time for which the service worked successfully before the occurrence of another failure i.e. the time in between the failures
